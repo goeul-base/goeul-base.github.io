@@ -133,6 +133,7 @@ footer { margin-top: 48px; background: var(--surface); border-top: 1px solid var
 footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 14px; }
 footer nav a { font-size: 16px; font-weight: 700; min-height: 44px; display: inline-flex; align-items: center; }
 footer p { margin: 4px 0; }
+.nw { white-space: nowrap; }
 
 /* 약관 페이지 */
 .doc { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px 20px; margin: 24px 0; }
@@ -150,7 +151,7 @@ footer p { margin: 4px 0; }
 .back { display: inline-flex; align-items: center; min-height: 48px; margin-top: 16px; font-weight: 700; }
 
 @media (min-width: 640px) {
-  .points { grid-template-columns: repeat(3, 1fr); }
+  .points { grid-template-columns: repeat(2, 1fr); }
   .hero h1 { font-size: 42px; }
   .cards { grid-template-columns: 1fr 1fr; }
   .cards .card:first-child { grid-column: 1 / -1; }

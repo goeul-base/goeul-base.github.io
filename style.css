@@ -112,10 +112,10 @@ h2 { font-family: "Gowun Batang", serif; font-size: 26px; line-height: 1.35; mar
 .compare tbody th { font-weight: 700; white-space: nowrap; }
 .compare .us { background: var(--primary-soft); color: var(--primary-dark); font-weight: 700; }
 @media (max-width: 600px) {
-  .compare { min-width: 0; font-size: 14px; table-layout: fixed; }
-  .compare th, .compare td { padding: 8px 6px; }
+  .compare { min-width: 0; font-size: 15.5px; table-layout: fixed; }
+  .compare th, .compare td { padding: 9px 5px; }
   .compare tbody th { white-space: nowrap; width: 24%; }
-  .compare thead th { font-size: 14px; line-height: 1.3; }
+  .compare thead th { font-size: 15px; line-height: 1.3; }
 }
 
 .compare-note { margin: 12px 0 0; font-size: 16px; color: var(--muted); line-height: 1.6; }
